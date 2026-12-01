@@ -1,6 +1,6 @@
 // Treino — cache offline. Aumenta a versão sempre que alterares ficheiros (força a atualização).
-const CACHE = 'treino-v1';
-const ASSETS = ['./', './index.html', './exercises.js', './manifest.json', './icon.svg', './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
+const CACHE = 'treino-v2';
+const ASSETS = ['./', './index.html', './exercises.js', './archivo.woff2', './manifest.json', './icon.svg', './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(ASSETS)).then(() => self.skipWaiting()));
